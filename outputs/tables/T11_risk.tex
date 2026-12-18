@@ -1,0 +1,21 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Under-performer detection (ADG < 0.25 kg/d): direct nested-CV classifiers vs risks derived from regression predictive distributions. Mean ± SD over CV repeats.}
+\label{tab:T11_risk}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Origin & Method & Prevalence & Repeats & AUROC & AUPRC & Brier & BalAcc & Prec@20 (true <0.25) \\
+\midrule
+May (M1+M2 -> M3) & Class prior & 0.122 & 10 & 0.314 ± 0.064 & 0.098 ± 0.006 & 0.111 ± 0.002 & 0.500 ± 0.000 & 0.025 ± 0.026 \\
+May (M1+M2 -> M3) & Logistic L2 (nested CV) & 0.122 & 10 & 0.279 ± 0.051 & 0.088 ± 0.006 & 0.112 ± 0.002 & 0.500 ± 0.000 & 0.020 ± 0.026 \\
+May (M1+M2 -> M3) & RF classifier (nested CV) & 0.122 & 10 & 0.205 ± 0.041 & 0.080 ± 0.003 & 0.118 ± 0.003 & 0.500 ± 0.000 & 0.005 ± 0.016 \\
+May (M1+M2 -> M3) & B1 Mean gain (P from predictive dist.) & 0.122 & 10 & 0.319 ± 0.054 & 0.095 ± 0.009 & 0.119 ± 0.002 & 0.500 ± 0.000 & 0.040 ± 0.032 \\
+May (M1+M2 -> M3) & B3 Ridge (P from predictive dist.) & 0.122 & 10 & 0.331 ± 0.070 & 0.104 ± 0.019 & 0.122 ± 0.003 & 0.500 ± 0.000 & 0.045 ± 0.044 \\
+May (M1+M2 -> M3) & B5 Bayes, no images (P from predictive dist.) & 0.122 & 3 & 0.335 ± 0.005 & 0.097 ± 0.003 & 0.128 ± 0.000 & 0.500 ± 0.000 & 0.083 ± 0.029 \\
+May (M1+M2 -> M3) & LGS-MV (P from predictive dist.) & 0.122 & 3 & 0.331 ± 0.027 & 0.098 ± 0.008 & 0.131 ± 0.003 & 0.498 ± 0.003 & 0.033 ± 0.029 \\
+April (birth+M1 -> M2) & not estimable & 0.061 & 0 & only 6 under-performers & nan & nan & nan & nan \\
+Apr2m (birth+M1 -> M3, 61 d) & not estimable & 0.061 & 0 & only 6 under-performers & nan & nan & nan & nan \\
+\bottomrule
+\end{tabular}
+\end{table}

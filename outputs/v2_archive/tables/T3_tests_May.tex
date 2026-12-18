@@ -1,0 +1,30 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Paired Diebold--Mariano tests (HLN-corrected, squared error; negative = LGS-MV better) and TOST equivalence of MAE (margins 0.01 kg/d, 0.31 kg, 0.05 BCS), origin May (M1+M2 -> M3); per-animal errors averaged over the 3 shared CV repeats (identical splits). Holm-adjusted within each family.}
+\label{tab:T3_tests_May}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Comparison & ΔMAE ADG & DM (SE) ADG & p (Holm) & p TOST ADG & ΔMAE W & p W (Holm) & ΔMAE BCS & p BCS (Holm) & p CRPS (Holm) \\
+\midrule
+LGS-MV vs B0 Carry-forward & -0.2616 & -11.35 & <0.001 & 1.000 & -8.109 & <0.001 & -0.076 & <0.001 & <0.001 \\
+LGS-MV vs B1 Mean gain & +0.0015 & +0.84 & 1.000 & 0.002 & +0.048 & 1.000 & +0.034 & 0.031 & 1.000 \\
+LGS-MV vs B2 Linear trend & -0.0183 & -1.91 & 0.820 & 0.806 & -0.568 & 0.820 & +0.005 & 1.000 & 0.614 \\
+LGS-MV vs B2s Shrunk trend & +0.0016 & +0.59 & 1.000 & 0.008 & +0.050 & 1.000 & +0.034 & 0.031 & 1.000 \\
+LGS-MV vs B3 Ridge & -0.0003 & +0.28 & 1.000 & <0.001 & -0.008 & 1.000 & +0.034 & 0.031 & 1.000 \\
+LGS-MV vs B3 RF & -0.0009 & -1.13 & 1.000 & 0.007 & -0.028 & 1.000 & +0.013 & 1.000 & 1.000 \\
+LGS-MV vs B3 GBM & -0.0262 & -3.59 & 0.008 & 0.990 & -0.813 & 0.008 & -0.002 & 1.000 & <0.001 \\
+LGS-MV vs B3 SVR & +0.0049 & +1.54 & 1.000 & 0.052 & +0.151 & 1.000 & +0.032 & 0.035 & 1.000 \\
+LGS-MV vs E1 Elastic net (nested CV) & +0.0007 & +0.28 & 1.000 & <0.001 & +0.021 & 1.000 & +0.033 & 0.031 & 1.000 \\
+LGS-MV vs E2 Huber robust (nested CV) & -0.0023 & -0.98 & 1.000 & 0.092 & -0.073 & 1.000 & -0.002 & 1.000 & 1.000 \\
+LGS-MV vs E3 Gaussian process (ARD) & -0.0107 & -1.46 & 1.000 & 0.557 & -0.333 & 1.000 & +0.014 & 1.000 & 0.054 \\
+LGS-MV vs E4 Random forest (nested CV) & -0.0000 & -0.28 & 1.000 & <0.001 & -0.001 & 1.000 & +0.027 & 0.084 & 1.000 \\
+LGS-MV vs E5 Gradient boosting (nested CV) & +0.0002 & +0.09 & 1.000 & <0.001 & +0.005 & 1.000 & +0.030 & 0.054 & 1.000 \\
+LGS-MV vs E6 Stacked ensemble (nested CV) & +0.0007 & +0.09 & 1.000 & 0.001 & +0.022 & 1.000 & +0.032 & 0.031 & 1.000 \\
+LGS-MV vs B4 Brody NLME & -0.0192 & -2.07 & 0.622 & 0.946 & -0.595 & 0.622 & +0.001 & 1.000 & 0.118 \\
+LGS-MV vs B5 Bayes, no images & +0.0009 & +0.17 & 1.000 & <0.001 & +0.027 & 1.000 & +0.001 & 1.000 & 1.000 \\
+LGS-MV vs B6 CNN fusion & +0.0015 & +0.85 & 1.000 & 0.004 & +0.045 & 1.000 & +0.031 & 0.050 & 1.000 \\
+LGS-MV vs B7 Image-weight trend & -0.7426 & -5.61 & <0.001 & 1.000 & -23.021 & <0.001 & -0.164 & <0.001 & <0.001 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Accuracy of LGS-MV with the boundary-avoiding photo-score prior, against v3 and B1 on the same repeats.}
+\label{tab:T19b_psiLN_accuracy}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+Origin & Method & Repeats & MAE ADG (kg/d) & MAE W (kg) & R²Δ [95\% CI] & Skill vs B1 & CRPS ADG & Cov 80/95 & AUROC & Spearman \\
+\midrule
+April & B1 Mean gain & 3 & 0.0893 & 2.68 & -0.021 [-0.075, -0.012] & +0.000 & 0.0615 & 0.76/0.99 & 0.40 & -0.17 \\
+April & LGS-MV v3 & 3 & 0.0920 & 2.76 & -0.107 [-0.325, 0.034] & -0.083 & 0.0637 & 0.79/0.98 & 0.77 & 0.15 \\
+April & LGS-MV + psi prior & 3 & 0.0932 & 2.80 & -0.138 [-0.377, 0.014] & -0.113 & 0.0645 & 0.78/0.97 & 0.76 & 0.14 \\
+April & LGS-MV size-only photos & 3 & 0.0858 & 2.57 & 0.037 [-0.118, 0.149] & +0.057 & 0.0597 & 0.77/0.99 & 0.69 & 0.22 \\
+Apr2m & B1 Mean gain & 3 & 0.0775 & 4.73 & -0.024 [-0.078, -0.016] & +0.000 & 0.0555 & 0.81/0.94 & 0.21 & -0.17 \\
+Apr2m & LGS-MV v3 & 3 & 0.0750 & 4.58 & 0.007 [-0.166, 0.138] & +0.031 & 0.0544 & 0.80/0.95 & 0.46 & 0.24 \\
+Apr2m & LGS-MV size-only photos & 3 & 0.0743 & 4.53 & 0.025 [-0.149, 0.158] & +0.048 & 0.0539 & 0.80/0.95 & 0.46 & 0.26 \\
+\bottomrule
+\end{tabular}
+\end{table}

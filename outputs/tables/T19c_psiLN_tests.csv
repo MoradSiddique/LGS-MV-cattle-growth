@@ -1,0 +1,7 @@
+Origin,Comparison,dMAE ADG,95% CI,DM,p,Max |forecast change| vs v3 (kg/d)
+April,LGS-MV + psi prior vs B1 Mean gain,+0.0005,"[-0.0072, +0.0079]",+0.33,0.739,--
+April,LGS-MV + psi prior vs LGS-MV v3,+0.0007,"[-0.0001, +0.0016]",+1.92,0.058,0.0185
+April,LGS-MV size-only photos vs B1 Mean gain,-0.0040,"[-0.0110, +0.0026]",-1.01,0.317,--
+April,LGS-MV size-only photos vs LGS-MV v3,-0.0037,"[-0.0074, -0.0002]",-2.04,0.044,0.0924
+Apr2m,LGS-MV size-only photos vs B1 Mean gain,-0.0037,"[-0.0102, +0.0027]",-0.71,0.480,--
+Apr2m,LGS-MV size-only photos vs LGS-MV v3,-0.0003,"[-0.0015, +0.0009]",-1.09,0.280,0.0242

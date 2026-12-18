@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{NUTS diagnostics of LGS-MV with the boundary-avoiding photo-score prior (s16; same splits, seeds, sampler and retry rule as v3). Population parameters as in T14.}
+\label{tab:T19a_psiLN_convergence}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Variant & Origin & Fits & Median max R-hat & Worst R-hat & Fits R-hat > 1.05 & Fits R-hat > 1.2 & Min ESS & Divergences (total) & Fits needing a retry \\
+\midrule
+LGS-MV psiLN & April & 15 & 1.02 & 2.307 & 2 & 1 & 2 & 982 & 5 \\
+LGS-MV psiLN & Apr2m & 2 & 2.078 & 3.144 & 1 & 1 & 2 & 0 & 1 \\
+LGS-MV sizeonly & Apr2m & 15 & 1.01 & 1.062 & 1 & 0 & 123 & 57 & 0 \\
+LGS-MV sizeonly & April & 15 & 1.017 & 1.047 & 0 & 0 & 126 & 2795 & 8 \\
+\bottomrule
+\end{tabular}
+\end{table}

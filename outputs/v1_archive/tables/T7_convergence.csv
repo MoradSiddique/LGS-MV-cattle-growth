@@ -1,0 +1,3 @@
+Model,Chains x draws,Divergences,Max R-hat,Min bulk ESS,Share R-hat < 1.01
+"B5 Bayes, no images",4 x 1000,0,1.065,73.0,0.86
+LGS-MV,4 x 1000,0,2.25,4.0,0.493

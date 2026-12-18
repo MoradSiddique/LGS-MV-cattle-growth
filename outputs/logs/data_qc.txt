@@ -1,0 +1,38 @@
+LGS-MV DATA QC REPORT
+======================
+
+Visit 1: 98 rows, 98 unique IDs; max |weight diff| vs metadata workbook = 0.0000 kg
+Visit 2: 98 rows, 98 unique IDs; max |weight diff| vs metadata workbook = 0.0000 kg
+Visit 3: 98 rows, 98 unique IDs; max |weight diff| vs metadata workbook = 0.0000 kg
+Animals present at all three visits: 98
+Max distinct values of static fields across visits: {'sex': 1, 'dob': 1, 'breed_type': 1, 'sire_breed': 1, 'dam_breed': 1, 'birth_weight': 1}
+
+Breed type counts: {'LxF': 31, 'L': 30, 'F': 17, '(LxF)2': 5, 'SLXL': 5, 'LxFxF': 3, '(LxF)3': 2, 'LxBR': 2, '(LxF)4': 1, 'SL': 1, 'FXL': 1}
+Sex counts: {'Female': 50, 'Male': 48}
+Mean breed fractions: {'frac_friesian': 0.393, 'frac_local': 0.55, 'frac_sahiwal': 0.042, 'frac_brahman': 0.015}
+feed_amount: values per visit = {1: ['3kg'], 2: ['3kg'], 3: ['3kg']}
+feed_freq: values per visit = {1: ['2 times'], 2: ['2 times'], 3: ['2 times']}
+weather_label: values per visit = {1: ['Sunny'], 2: ['Cloudy'], 3: ['Humid']}
+
+weight: n_missing=0, min=23.13, max=172.86
+body_length: n_missing=0, min=72.7, max=152.4
+leg_length: n_missing=0, min=65.4, max=120.1
+bcs: n_missing=0, min=2.25, max=3.75
+age_days: n_missing=0, min=63, max=441
+BCS levels: [np.float64(2.25), np.float64(2.5), np.float64(2.75), np.float64(3.0), np.float64(3.25), np.float64(3.5), np.float64(3.75)]
+adg_b1: mean=0.165, sd=0.142, min=0.025, max=0.619
+adg12: mean=0.409, sd=0.106, min=0.226, max=0.703
+adg23: mean=0.376, sd=0.154, min=-0.035, max=0.699
+Pearson r(ADG12, ADG23) = 0.093  (noise ceiling input)
+Animals with a negative monthly gain: 6 -> ['9574', '9681', '9600', 'F-771', '9775', '9729']
+
+Photos extracted: 1176 (expected 1176)
+Photos per visit x view:
+view   Back  Front  Side  Upper
+visit                          
+1        98     98    98     98
+2        98     98    98     98
+3        98     98    98     98
+Image sizes (w x h) most common: {(600, 450): 590, (338, 450): 583, (337, 450): 2, (600, 395): 1}
+NOTE: visit-3 photos are extracted for documentation only and are never read by any model.
+NOTE: the 'Interpretation' column of the June workbook is outcome-derived and is never read.

@@ -1,0 +1,5 @@
+view,feature,size_mean,size_lo,size_hi,condition_mean,condition_lo,condition_hi,size_snr,condition_snr
+Front,photo scores,0.2654,0.1496,0.3798,0.1749,0.0447,0.2985,0.2731,0.1798
+Back,photo scores,0.0404,0.0024,0.1094,0.1945,0.0276,0.3473,0.0399,0.2029
+Side,photo scores,0.5919,0.4962,0.6862,0.2212,0.0762,0.3819,0.7248,0.233
+Upper,photo scores,0.1884,0.0756,0.3044,0.3252,0.1172,0.4858,0.1905,0.3658

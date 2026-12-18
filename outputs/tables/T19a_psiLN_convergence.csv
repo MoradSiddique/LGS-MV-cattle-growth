@@ -1,0 +1,5 @@
+Variant,Origin,Fits,Median max R-hat,Worst R-hat,Fits R-hat > 1.05,Fits R-hat > 1.2,Min ESS,Divergences (total),Fits needing a retry
+LGS-MV psiLN,April,15,1.02,2.307,2,1,2,982,5
+LGS-MV psiLN,Apr2m,2,2.078,3.144,1,1,2,0,1
+LGS-MV sizeonly,Apr2m,15,1.01,1.062,1,0,123,57,0
+LGS-MV sizeonly,April,15,1.017,1.047,0,0,126,2795,8

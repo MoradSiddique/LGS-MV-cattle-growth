@@ -1,0 +1,29 @@
+﻿full fit: B5 Bayes, no images
+full fit: LGS-MV
+                   model        parameter      mean     r_hat       n_eff
+91                LGS-MV              phi  2.531138  1.184038   19.233082
+81                LGS-MV         gamma[4]  0.004575  1.074721   49.675948
+26   B5 Bayes, no images          lam0[1]  0.013493  1.068797   83.976373
+79                LGS-MV         gamma[2] -0.001832  1.068128   64.999608
+55                LGS-MV  Lambda_Upper[1]  0.353639  1.058040   72.161871
+77                LGS-MV         gamma[0]  0.000024  1.055602   78.087335
+85                LGS-MV          lam0[1]  0.015582  1.052986   67.813300
+103               LGS-MV       sigma_w[1]  0.997441  1.052719   95.514880
+105               LGS-MV            tau_c  1.880327  1.047929  106.644637
+35   B5 Bayes, no images       sigma_w[0]  1.915289  1.046467   78.195625
+78                LGS-MV         gamma[1]  0.003318  1.043701   79.679292
+102               LGS-MV       sigma_w[0]  2.705252  1.036364  147.126377
+49                LGS-MV   Lambda_Back[1]  0.220656  1.032331  118.773130
+80                LGS-MV         gamma[3] -0.004573  1.027182  168.742829
+63                LGS-MV       a_Upper[1] -0.286257  1.026107  158.273811
+40   B5 Bayes, no images         tau_f[1]  0.934068  1.025509  258.333901
+51                LGS-MV  Lambda_Front[1]  0.179329  1.025405  168.853362
+99                LGS-MV     psi_Upper[1]  0.889916  1.025328  167.337293
+36   B5 Bayes, no images       sigma_w[1]  1.321925  1.025269  123.086450
+25   B5 Bayes, no images          lam0[0]  0.001210  1.025192   84.640182
+45                LGS-MV             B[2] -0.101258  1.025166  184.901662
+53                LGS-MV   Lambda_Side[1]  0.250286  1.023613  185.053467
+44                LGS-MV             B[1]  0.046101  1.022926  198.300963
+84                LGS-MV          lam0[0] -0.006687  1.021402  175.925310
+108               LGS-MV            tau_g  0.027442  1.021335  195.467362
+saved Fig11_posterior_predictive

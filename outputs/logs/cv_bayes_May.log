@@ -1,0 +1,2 @@
+  B4 Brody NLME                May (M1+M2 -> M3)        kfold    407.5s  MAE_ADG=0.1525
+  B5 Bayes, no images          May (M1+M2 -> M3)        kfold   6009.7s  MAE_ADG=0.1200

@@ -1,0 +1,4 @@
+﻿('B5', 'April', 0, 'v3 floor 0.5, no growth state') {'divergences': 439, 'max_rhat': 1.0173262718175113, 'worst': 'sigma_w', 'min_ess': 227.4698411585877, 'forecast_rhat': 1.0021107861082323, 'minutes': 1.6755550702412922}
+('LGS-MV', 'April', 0, 'v3 floor 0.5, no growth state') {'divergences': 180, 'max_rhat': 1.022017385279636, 'worst': 'sigma_w', 'min_ess': 292.50732401239617, 'forecast_rhat': 1.0019349124217871, 'minutes': 2.852947537104289}
+('B5', 'April', 1, 'v3 floor 0.5, no growth state') {'divergences': 87, 'max_rhat': 1.0108990848551838, 'worst': 'sigma_w', 'min_ess': 317.47666655073164, 'forecast_rhat': 1.0008795204541177, 'minutes': 1.6050930301348367}
+('LGS-MV', 'April', 1, 'v3 floor 0.5, no growth state') {'divergences': 32, 'max_rhat': 3.661835162483984, 'worst': 'tau_c', 'min_ess': 2.1498402553612133, 'forecast_rhat': 1.0016820065015424, 'minutes': 2.444365890820821}

@@ -1,0 +1,48 @@
+﻿..\.venv\Scripts\python.exe : Using cache found in C:\Users\Morad\Documents\Claude Code\Time 
+Series\Code\.cache\torch\hub\facebookresearch_dinov2_main
+At line:1 char:311
++ ... }; cd code; ..\.venv\Scripts\python.exe s02_image_features.py > ..\ou ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Using cache fou...rch_dinov2_main:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+C:\Users\Morad\Documents\Claude Code\Time 
+Series\Code\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not 
+available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+C:\Users\Morad\Documents\Claude Code\Time 
+Series\Code\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\attention.py:33: UserWarning: xFormers is not 
+available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+C:\Users\Morad\Documents\Claude Code\Time 
+Series\Code\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\block.py:40: UserWarning: xFormers is not 
+available (Block)
+  warnings.warn("xFormers is not available (Block)")
+visit 1: 10/98 animals
+visit 1: 20/98 animals
+visit 1: 30/98 animals
+visit 1: 40/98 animals
+visit 1: 50/98 animals
+visit 1: 60/98 animals
+visit 1: 70/98 animals
+visit 1: 80/98 animals
+visit 1: 90/98 animals
+visit 2: 10/98 animals
+visit 2: 20/98 animals
+visit 2: 30/98 animals
+visit 2: 40/98 animals
+visit 2: 50/98 animals
+visit 2: 60/98 animals
+visit 2: 70/98 animals
+visit 2: 80/98 animals
+visit 2: 90/98 animals
+view    Back  Front   Side  Upper
+visit                            
+1      0.653  0.551  0.867  0.541
+2      0.765  0.541  0.847  0.612
+Traceback (most recent call last):
+  File "C:\Users\Morad\Documents\Claude Code\Time Series\Code\code\s02_image_features.py", line 199, in <module>
+    main()
+  File "C:\Users\Morad\Documents\Claude Code\Time Series\Code\code\s02_image_features.py", line 195, in main
+    print("flag counts:", qc.flags.str.split(";").explode().value_counts().to_dict())
+AttributeError: 'Flags' object has no attribute 'str'

@@ -1,0 +1,11 @@
+﻿May (M1+M2 -> M3) under-performers: 12
+              Origin                                         Method  Prevalence  Repeats          AUROC          AUPRC          Brier         BalAcc Prec@20 (true <0.25)
+0  May (M1+M2 -> M3)                                    Class prior       0.122       10  0.314 ± 0.064  0.098 ± 0.006  0.111 ± 0.002  0.500 ± 0.000        0.025 ± 0.026
+1  May (M1+M2 -> M3)                        Logistic L2 (nested CV)       0.122       10  0.279 ± 0.051  0.088 ± 0.006  0.112 ± 0.002  0.500 ± 0.000        0.020 ± 0.026
+2  May (M1+M2 -> M3)                      RF classifier (nested CV)       0.122       10  0.205 ± 0.041  0.080 ± 0.003  0.118 ± 0.003  0.500 ± 0.000        0.005 ± 0.016
+3  May (M1+M2 -> M3)         B1 Mean gain (P from predictive dist.)       0.122       10  0.319 ± 0.054  0.095 ± 0.009  0.119 ± 0.002  0.500 ± 0.000        0.040 ± 0.032
+4  May (M1+M2 -> M3)             B3 Ridge (P from predictive dist.)       0.122       10  0.331 ± 0.070  0.104 ± 0.019  0.122 ± 0.003  0.500 ± 0.000        0.045 ± 0.044
+5  May (M1+M2 -> M3)  B5 Bayes, no images (P from predictive dist.)       0.122        3  0.335 ± 0.005  0.097 ± 0.003  0.128 ± 0.000  0.500 ± 0.000        0.083 ± 0.029
+6  May (M1+M2 -> M3)               LGS-MV (P from predictive dist.)       0.122        3  0.331 ± 0.027  0.098 ± 0.008  0.131 ± 0.003  0.498 ± 0.003        0.033 ± 0.029
+April (birth+M1 -> M2) under-performers: 6
+Apr2m (birth+M1 -> M3, 61 d) under-performers: 6

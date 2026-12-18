@@ -1,0 +1,16 @@
+  E1 Elastic net (nested CV)   April (birth+M1 -> M2)   kfold    103.8s  MAE_ADG=0.0871
+  E2 Huber robust (nested CV)  April (birth+M1 -> M2)   kfold    689.3s  MAE_ADG=0.0911
+  E3 Gaussian process (ARD)    April (birth+M1 -> M2)   kfold    398.6s  MAE_ADG=0.0941
+  E4 Random forest (nested CV) April (birth+M1 -> M2)   kfold   3960.4s  MAE_ADG=0.0923
+  E5 Gradient boosting (nested CV) April (birth+M1 -> M2)   kfold   4419.4s  MAE_ADG=0.0912
+  E6 Stacked ensemble (nested CV) April (birth+M1 -> M2)   kfold   1376.6s  MAE_ADG=0.0914
+  [cached] B0 Carry-forward / April (birth+M1 -> M2) / kfold
+  [cached] B1 Mean gain / April (birth+M1 -> M2) / kfold
+  [cached] B2 Linear trend / April (birth+M1 -> M2) / kfold
+  [cached] B2s Shrunk trend / April (birth+M1 -> M2) / kfold
+  [cached] B3 Ridge / April (birth+M1 -> M2) / kfold
+  [cached] B3 RF / April (birth+M1 -> M2) / kfold
+  [cached] B3 GBM / April (birth+M1 -> M2) / kfold
+  [cached] B3 SVR / April (birth+M1 -> M2) / kfold
+  [cached] B6 CNN fusion / April (birth+M1 -> M2) / kfold
+  [cached] B7 Image-weight trend / April (birth+M1 -> M2) / kfold
