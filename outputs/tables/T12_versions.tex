@@ -1,0 +1,33 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Model versions on the same three CV repeats. v2 was selected after inspecting held-out May results of v1; v3 (final) was selected on convergence diagnostics only. The comparison on real data is exploratory.}
+\label{tab:T12_versions}
+\begin{tabular}{lrrrrrr}
+\toprule
+Origin & Method & MAE ADG & R²Δ & MAE W & CRPS ADG & Cov 80/95 \\
+\midrule
+May & B1 Mean gain & 0.1160 & -0.029 & 3.60 & 0.0860 & 0.83/0.92 \\
+May & B5 v1 & 0.1190 & -0.066 & 3.69 & 0.0880 & 0.80/0.93 \\
+May & B5 v2 & 0.1167 & -0.058 & 3.62 & 0.0868 & 0.81/0.94 \\
+May & B5 v3 & 0.1170 & -0.061 & 3.63 & 0.0868 & 0.81/0.94 \\
+May & LGS-MV v1 & 0.1224 & -0.070 & 3.80 & 0.0890 & 0.80/0.93 \\
+May & LGS-MV v2 & 0.1186 & -0.076 & 3.68 & 0.0876 & 0.82/0.94 \\
+May & LGS-MV v3 & 0.1210 & -0.132 & 3.75 & 0.0898 & 0.78/0.94 \\
+April & B1 Mean gain & 0.0893 & -0.021 & 2.68 & 0.0615 & 0.76/0.99 \\
+April & B5 v1 & 0.0913 & -0.087 & 2.74 & 0.0635 & 0.79/0.98 \\
+April & B5 v2 & 0.0853 & 0.038 & 2.56 & 0.0597 & 0.78/0.98 \\
+April & B5 v3 & 0.0854 & 0.036 & 2.56 & 0.0598 & 0.77/0.98 \\
+April & LGS-MV v1 & 0.0983 & -0.247 & 2.95 & 0.0676 & 0.78/0.98 \\
+April & LGS-MV v2 & 0.0907 & -0.066 & 2.72 & 0.0628 & 0.77/0.97 \\
+April & LGS-MV v3 & 0.0920 & -0.107 & 2.76 & 0.0637 & 0.79/0.98 \\
+Apr2m & B1 Mean gain & 0.0775 & -0.024 & 4.73 & 0.0555 & 0.81/0.94 \\
+Apr2m & B5 v1 & 0.0826 & -0.090 & 5.04 & 0.0579 & 0.80/0.96 \\
+Apr2m & B5 v2 & 0.0742 & 0.020 & 4.53 & 0.0541 & 0.81/0.95 \\
+Apr2m & B5 v3 & 0.0741 & 0.025 & 4.52 & 0.0539 & 0.80/0.95 \\
+Apr2m & LGS-MV v1 & 0.0856 & -0.161 & 5.22 & 0.0596 & 0.80/0.94 \\
+Apr2m & LGS-MV v2 & 0.0771 & -0.030 & 4.70 & 0.0554 & 0.78/0.94 \\
+Apr2m & LGS-MV v3 & 0.0750 & 0.007 & 4.58 & 0.0544 & 0.80/0.95 \\
+\bottomrule
+\end{tabular}
+\end{table}

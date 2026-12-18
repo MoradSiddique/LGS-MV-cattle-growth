@@ -1,0 +1,16 @@
+Origin,Target,Reliability scenario,Reliability,SD target (kg/d),MAE B1 (kg/d),MAE floor (kg/d),Max gain vs B1 (kg/d),"Max gain vs B1 (kg, target weight)",Max gain vs B1 (%),MAE LGS-MV (kg/d),Best observed MAE (kg/d),Best observed method
+May,ADG23,Raw test-retest r (no May error),0.064,0.154,0.1164,0.1127,0.0037,0.12,3.2,0.121,0.1141,B3 SVR
+May,ADG23,"Shared-weighing corrected, May error SD 1.0 kg",0.109,0.154,0.1164,0.1099,0.0064,0.2,5.5,0.121,0.1141,B3 SVR
+May,ADG23,"Shared-weighing corrected, May error SD 1.5 kg",0.166,0.154,0.1164,0.1065,0.0099,0.31,8.5,0.121,0.1141,B3 SVR
+May,ADG23,"Shared-weighing corrected, May error SD 2.0 kg",0.245,0.154,0.1164,0.1014,0.015,0.47,12.9,0.121,0.1141,B3 SVR
+May,ADG23,Model-based rho_model (LGS-MV) mean,0.162,0.154,0.1164,0.1067,0.0097,0.3,8.3,0.121,0.1141,B3 SVR
+May,ADG23,"Model-based rho_model, upper 90% CrI",0.251,0.154,0.1164,0.101,0.0154,0.48,13.2,0.121,0.1141,B3 SVR
+May,ADG23,"Raw r, upper 95% bootstrap CI",0.304,0.154,0.1164,0.0975,0.0189,0.59,16.3,0.121,0.1141,B3 SVR
+April,ADG12,Raw test-retest r (no May error),0.135,0.106,0.0893,0.0831,0.0062,0.19,6.9,0.092,0.0854,"B5 Bayes, no images"
+April,ADG12,"Shared-weighing corrected, May error SD 1.0 kg",0.231,0.106,0.0893,0.0784,0.0109,0.33,12.2,0.092,0.0854,"B5 Bayes, no images"
+April,ADG12,"Shared-weighing corrected, May error SD 1.5 kg",0.351,0.106,0.0893,0.0722,0.0172,0.51,19.2,0.092,0.0854,"B5 Bayes, no images"
+April,ADG12,"Shared-weighing corrected, May error SD 2.0 kg",0.518,0.106,0.0893,0.0623,0.027,0.81,30.2,0.092,0.0854,"B5 Bayes, no images"
+Apr2m,ADG13,Raw test-retest r (no May error),0.158,0.098,0.078,0.0717,0.0063,0.38,8.1,0.075,0.0741,"B5 Bayes, no images"
+Apr2m,ADG13,"Shared-weighing corrected, May error SD 1.0 kg",0.27,0.098,0.078,0.0669,0.0111,0.68,14.2,0.075,0.0741,"B5 Bayes, no images"
+Apr2m,ADG13,"Shared-weighing corrected, May error SD 1.5 kg",0.41,0.098,0.078,0.0604,0.0176,1.08,22.6,0.075,0.0741,"B5 Bayes, no images"
+Apr2m,ADG13,"Shared-weighing corrected, May error SD 2.0 kg",0.606,0.098,0.078,0.0498,0.0282,1.72,36.2,0.075,0.0741,"B5 Bayes, no images"

@@ -1,0 +1,36 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Leave-one-breed-group-out validation (May origin): every animal of the held-out group is forecast by a model fitted without that group.}
+\label{tab:T6_lobo}
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & Held-out group & n & MAE ADG & MAE W & MAE BCS & Cov95 ADG \\
+\midrule
+B1 Mean gain & Friesian & 17 & 0.1257 & 3.9 & 0.149 & 0.88 \\
+B2 Linear trend & Friesian & 17 & 0.1389 & 4.31 & 0.166 & 0.94 \\
+B3 Ridge & Friesian & 17 & 0.1276 & 3.96 & 0.148 & 0.88 \\
+B4 Brody NLME & Friesian & 17 & 0.1479 & 4.58 & 0.186 & 0.88 \\
+B5 Bayes, no images & Friesian & 17 & 0.1279 & 3.96 & 0.185 & 0.88 \\
+LGS-MV & Friesian & 17 & 0.1342 & 4.16 & 0.201 & 0.88 \\
+B1 Mean gain & Local & 30 & 0.1132 & 3.51 & 0.153 & 0.93 \\
+B2 Linear trend & Local & 30 & 0.1503 & 4.66 & 0.207 & 0.9 \\
+B3 Ridge & Local & 30 & 0.1126 & 3.49 & 0.154 & 0.93 \\
+B4 Brody NLME & Local & 30 & 0.1182 & 3.66 & 0.189 & 0.9 \\
+B5 Bayes, no images & Local & 30 & 0.1236 & 3.83 & 0.189 & 0.93 \\
+LGS-MV & Local & 30 & 0.1077 & 3.34 & 0.193 & 0.93 \\
+B1 Mean gain & Local x Friesian & 43 & 0.1252 & 3.88 & 0.129 & 0.93 \\
+B2 Linear trend & Local x Friesian & 43 & 0.1313 & 4.07 & 0.153 & 1.0 \\
+B3 Ridge & Local x Friesian & 43 & 0.1239 & 3.84 & 0.129 & 0.93 \\
+B4 Brody NLME & Local x Friesian & 43 & 0.1516 & 4.7 & 0.163 & 0.77 \\
+B5 Bayes, no images & Local x Friesian & 43 & 0.1332 & 4.13 & 0.163 & 0.93 \\
+LGS-MV & Local x Friesian & 43 & 0.1408 & 4.37 & 0.167 & 0.88 \\
+B1 Mean gain & Sahiwal/Brahman cross & 8 & 0.0719 & 2.23 & 0.194 & 1.0 \\
+B2 Linear trend & Sahiwal/Brahman cross & 8 & 0.0965 & 2.99 & 0.191 & 1.0 \\
+B3 Ridge & Sahiwal/Brahman cross & 8 & 0.0776 & 2.41 & 0.194 & 1.0 \\
+B4 Brody NLME & Sahiwal/Brahman cross & 8 & 0.1197 & 3.71 & 0.192 & 1.0 \\
+B5 Bayes, no images & Sahiwal/Brahman cross & 8 & 0.0865 & 2.68 & 0.193 & 1.0 \\
+LGS-MV & Sahiwal/Brahman cross & 8 & 0.073 & 2.26 & 0.192 & 1.0 \\
+\bottomrule
+\end{tabular}
+\end{table}

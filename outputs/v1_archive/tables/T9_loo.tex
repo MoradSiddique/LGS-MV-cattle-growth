@@ -1,0 +1,14 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{PSIS-LOO (leave-one-animal-out) on the shared weight + BCS likelihood and the model-based reliability of the ADG May-Jun signal (rho_model). NOTE: most Pareto k exceed 0.7 because each animal carries its own latent parameters, so PSIS-LOO is unreliable here; the exact animal-level K-fold CV (Tables 2-3) is the primary model comparison.}
+\label{tab:T9_loo}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Model & elpd\_loo & SE & p\_loo & Pareto k > 0.7 & rho\_model mean & rho\_model 90\% CrI & elpd\_diff (LGS-MV - B5) & SE diff \\
+\midrule
+B5 Bayes, no images & -1073.4 & 14.17 & 215.01 & 98 & 0.147 & [0.079, 0.230] & 0.0 & 0.0 \\
+LGS-MV & -1087.44 & 14.57 & 206.29 & 94 & 0.085 & [0.042, 0.143] & -14.04 & 6.53 \\
+\bottomrule
+\end{tabular}
+\end{table}

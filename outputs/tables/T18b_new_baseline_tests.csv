@@ -1,0 +1,13 @@
+Origin,Comparison,Shared repeats,dMAE ADG,DM,p,p TOST,p (Holm)
+May,B8 Animal BLUP shrinkage vs B1 Mean gain,10,-0.0005,-0.33,0.743,<0.001,1.000
+May,B8 Animal BLUP shrinkage vs LGS-MV,3,-0.0045,-1.52,0.131,0.074,1.000
+May,B9 Group mean (EB) vs B1 Mean gain,10,-0.0002,+0.39,0.698,<0.001,1.000
+May,B9 Group mean (EB) vs LGS-MV,3,-0.0032,-1.30,0.198,0.026,1.000
+April,B8 Animal BLUP shrinkage vs B1 Mean gain,10,-0.0001,-1.28,0.205,<0.001,1.000
+April,B8 Animal BLUP shrinkage vs LGS-MV,3,+0.0002,-0.12,0.906,0.006,1.000
+April,B9 Group mean (EB) vs B1 Mean gain,10,-0.0026,-1.26,0.211,<0.001,1.000
+April,B9 Group mean (EB) vs LGS-MV,3,-0.0027,-1.03,0.304,0.016,1.000
+Apr2m,B8 Animal BLUP shrinkage vs B1 Mean gain,5,+0.0004,+1.10,0.273,<0.001,1.000
+Apr2m,B8 Animal BLUP shrinkage vs LGS-MV,3,+0.0038,+0.62,0.534,0.029,1.000
+Apr2m,B9 Group mean (EB) vs B1 Mean gain,5,-0.0028,-1.21,0.231,0.002,1.000
+Apr2m,B9 Group mean (EB) vs LGS-MV,3,+0.0012,-0.49,0.627,<0.001,1.000

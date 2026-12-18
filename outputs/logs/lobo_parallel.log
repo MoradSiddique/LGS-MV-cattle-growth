@@ -1,0 +1,6 @@
+  [cached] B1 Mean gain / May (M1+M2 -> M3) / lobo
+  [cached] B2 Linear trend / May (M1+M2 -> M3) / lobo
+  [cached] B3 Ridge / May (M1+M2 -> M3) / lobo
+  B4 Brody NLME                May (M1+M2 -> M3)        lobo     119.2s  MAE_ADG=0.1381
+  B5 Bayes, no images          May (M1+M2 -> M3)        lobo     770.8s  MAE_ADG=0.1277
+  LGS-MV                       May (M1+M2 -> M3)        lobo    1838.0s  MAE_ADG=0.1274

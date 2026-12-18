@@ -1,0 +1,2 @@
+  B4 Brody NLME                April (birth+M1 -> M2)   kfold    391.1s  MAE_ADG=0.0939
+  B5 Bayes, no images          April (birth+M1 -> M2)   kfold   4510.3s  MAE_ADG=0.0917

@@ -1,0 +1,34 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{NUTS diagnostics of the cross-validation fits (population parameters, after the retry rule). Fits with R-hat > 1.05 or low ESS are not converged by usual standards.}
+\label{tab:T14_cv_convergence}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Method & Origin & Scheme & Fits & Median max R-hat & Worst R-hat & Fits R-hat > 1.05 & Fits R-hat > 1.2 & Min ESS & Divergences \\
+\midrule
+A0 Full model & May & kfold & 5 & 1.009 & 1.03 & 0 & 0 & 107 & 0 \\
+A1 No birth anchor & May & kfold & 5 & 1.003 & 1.01 & 0 & 0 & 571 & 0 \\
+A2 Gaussian weight errors & May & kfold & 5 & 1.014 & 1.02 & 0 & 0 & 205 & 0 \\
+A3 Without Back view & May & kfold & 5 & 1.008 & 1.01 & 0 & 0 & 408 & 0 \\
+A3 Without Front view & May & kfold & 5 & 1.005 & 1.02 & 0 & 0 & 229 & 0 \\
+A3 Without Side view & May & kfold & 5 & 1.014 & 1.02 & 0 & 0 & 287 & 0 \\
+A3 Without Upper view & May & kfold & 5 & 1.009 & 1.02 & 0 & 0 & 339 & 0 \\
+A4 DINOv2 features only & May & kfold & 5 & 1.007 & 1.09 & 1 & 0 & 38 & 0 \\
+A4 Silhouette features only & May & kfold & 5 & 1.009 & 1.02 & 0 & 0 & 271 & 0 \\
+A6 No tape lengths & May & kfold & 5 & 1.010 & 1.17 & 1 & 0 & 25 & 0 \\
+A7 No persistent growth state & May & kfold & 5 & 1.007 & 1.02 & 0 & 0 & 445 & 0 \\
+A8 Window slope from individual rate (v1) & May & kfold & 5 & 1.020 & 1.77 & 2 & 1 & 3 & 0 \\
+A9 v2 identification (no error floor, link on tau\_g scale) & May & kfold & 5 & 1.026 & 1.25 & 2 & 1 & 5 & 0 \\
+B4 Brody NLME & May & lobo & 4 & 1.015 & 1.02 & 0 & 0 & 376 & 0 \\
+B5 Bayes, no images & Apr2m & kfold & 15 & 1.015 & 1.03 & 0 & 0 & 121 & 7 \\
+B5 Bayes, no images & April & kfold & 15 & 1.020 & 1.05 & 0 & 0 & 75 & 2993 \\
+B5 Bayes, no images & May & kfold & 15 & 1.011 & 1.02 & 0 & 0 & 248 & 0 \\
+B5 Bayes, no images & May & lobo & 4 & 1.008 & 1.02 & 0 & 0 & 354 & 0 \\
+LGS-MV & Apr2m & kfold & 15 & 1.024 & 4.24 & 3 & 3 & 2 & 21 \\
+LGS-MV & April & kfold & 15 & 1.027 & 3.29 & 4 & 3 & 2 & 1520 \\
+LGS-MV & May & kfold & 15 & 1.010 & 1.03 & 0 & 0 & 232 & 0 \\
+LGS-MV & May & lobo & 4 & 1.132 & 2.72 & 2 & 2 & 2 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}

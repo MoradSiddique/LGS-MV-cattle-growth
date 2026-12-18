@@ -1,0 +1,11 @@
+.venv/
+.venv.zip
+.cache/
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.ckpt
+*.npy
+*.zip
+outputs/bignet/

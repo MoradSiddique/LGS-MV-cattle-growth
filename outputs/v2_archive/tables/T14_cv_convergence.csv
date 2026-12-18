@@ -1,0 +1,22 @@
+Method,Origin,Scheme,Fits,Median max R-hat,Worst R-hat,Fits R-hat > 1.05,Fits R-hat > 1.2,Min ESS,Divergences
+A0 Full model (short chains),May,kfold,5,1.141,1.64,5,2,3,0
+A1 No birth anchor,May,kfold,5,1.088,1.19,3,0,10,0
+A2 Gaussian weight errors,May,kfold,5,1.082,1.23,5,1,6,0
+A3 Without Back view,May,kfold,5,1.076,1.50,3,1,4,0
+A3 Without Front view,May,kfold,5,1.048,1.53,2,2,3,0
+A3 Without Side view,May,kfold,5,1.128,1.22,5,1,13,0
+A3 Without Upper view,May,kfold,5,1.056,1.19,3,0,10,0
+A4 DINOv2 features only,May,kfold,5,1.085,1.17,5,0,10,0
+A4 Silhouette features only,May,kfold,5,1.090,2.90,4,1,2,71
+A6 No tape lengths,May,kfold,5,1.160,4.68,4,1,2,1
+A7 No persistent growth state,May,kfold,5,1.050,1.12,2,0,13,0
+A8 Window slope from individual rate (v1),May,kfold,5,1.106,1.27,5,1,6,0
+B4 Brody NLME,May,lobo,4,1.015,1.02,0,0,376,0
+"B5 Bayes, no images",Apr2m,kfold,15,1.058,1.18,11,0,26,44
+"B5 Bayes, no images",April,kfold,15,1.077,1.14,14,0,14,1111
+"B5 Bayes, no images",May,kfold,15,1.040,1.08,5,0,41,0
+"B5 Bayes, no images",May,lobo,4,1.052,1.09,2,0,24,1
+LGS-MV,Apr2m,kfold,15,1.074,3.24,11,2,3,302
+LGS-MV,April,kfold,15,1.099,2.06,11,1,3,674
+LGS-MV,May,kfold,15,1.067,1.70,8,4,3,0
+LGS-MV,May,lobo,4,1.236,1.65,2,2,3,0

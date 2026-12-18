@@ -1,0 +1,26 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Ablations of LGS-MV (May origin, one 5-fold repeat, NUTS 4 × 1500 draws after 1500 warm-up for every variant incl. the reference full model; identical splits). DM p-values are paired against the full model.}
+\label{tab:T4_ablation}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Variant & MAE W & MAE ADG & R²Δ & MAE BCS & CRPS ADG & Cov95 ADG & p DM ADG vs full & p DM BCS vs full \\
+\midrule
+A0 Full model & 3.75 & 0.1209 & -0.110 & 0.183 & 0.0889 & 0.94 & -- & -- \\
+A1 No birth anchor & 3.75 & 0.1211 & -0.114 & 0.183 & 0.0890 & 0.94 & 0.639 & 0.502 \\
+A2 Gaussian weight errors & 3.75 & 0.1211 & -0.112 & 0.183 & 0.0891 & 0.94 & 0.834 & 0.337 \\
+A3 Without Back view & 3.62 & 0.1167 & -0.067 & 0.183 & 0.0868 & 0.94 & 0.046 & 0.399 \\
+A3 Without Front view & 3.61 & 0.1164 & -0.064 & 0.183 & 0.0867 & 0.94 & 0.042 & 0.538 \\
+A3 Without Side view & 3.76 & 0.1214 & -0.114 & 0.183 & 0.0891 & 0.94 & 0.623 & 0.846 \\
+A3 Without Upper view & 3.59 & 0.1159 & -0.059 & 0.181 & 0.0865 & 0.94 & 0.042 & 0.587 \\
+A4 DINOv2 features only & 3.79 & 0.1222 & -0.109 & 0.188 & 0.0891 & 0.94 & 0.970 & 0.042 \\
+A4 Silhouette features only & 3.61 & 0.1164 & -0.056 & 0.178 & 0.0864 & 0.94 & 0.088 & 0.074 \\
+A5 Mean-field ADVI (approximate) [FAILED: 20/98 predictions NaN] & -- & -- & -- & -- & -- & -- & -- & -- \\
+A6 No tape lengths & 3.54 & 0.1141 & -0.041 & 0.184 & 0.0852 & 0.94 & 0.056 & 0.278 \\
+A7 No persistent growth state & 3.63 & 0.1172 & -0.056 & 0.184 & 0.0867 & 0.94 & 0.396 & 0.323 \\
+A8 Window slope from individual rate (v1) & 3.76 & 0.1214 & -0.060 & 0.185 & 0.0886 & 0.94 & 0.497 & 0.104 \\
+A9 v2 identification (no error floor, link on tau\_g scale) & 3.60 & 0.1160 & -0.021 & 0.182 & 0.0855 & 0.94 & 0.119 & 0.997 \\
+\bottomrule
+\end{tabular}
+\end{table}

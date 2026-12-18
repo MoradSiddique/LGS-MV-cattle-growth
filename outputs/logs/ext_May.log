@@ -1,0 +1,16 @@
+  E1 Elastic net (nested CV)   May (M1+M2 -> M3)        kfold    778.8s  MAE_ADG=0.1173
+  E2 Huber robust (nested CV)  May (M1+M2 -> M3)        kfold   1334.9s  MAE_ADG=0.1222
+  E3 Gaussian process (ARD)    May (M1+M2 -> M3)        kfold    564.7s  MAE_ADG=0.1331
+  E4 Random forest (nested CV) May (M1+M2 -> M3)        kfold   3990.1s  MAE_ADG=0.1179
+  E5 Gradient boosting (nested CV) May (M1+M2 -> M3)        kfold   4619.4s  MAE_ADG=0.1180
+  E6 Stacked ensemble (nested CV) May (M1+M2 -> M3)        kfold   3102.0s  MAE_ADG=0.1192
+  [cached] B0 Carry-forward / May (M1+M2 -> M3) / kfold
+  [cached] B1 Mean gain / May (M1+M2 -> M3) / kfold
+  [cached] B2 Linear trend / May (M1+M2 -> M3) / kfold
+  [cached] B2s Shrunk trend / May (M1+M2 -> M3) / kfold
+  [cached] B3 Ridge / May (M1+M2 -> M3) / kfold
+  [cached] B3 RF / May (M1+M2 -> M3) / kfold
+  [cached] B3 GBM / May (M1+M2 -> M3) / kfold
+  [cached] B3 SVR / May (M1+M2 -> M3) / kfold
+  [cached] B6 CNN fusion / May (M1+M2 -> M3) / kfold
+  [cached] B7 Image-weight trend / May (M1+M2 -> M3) / kfold

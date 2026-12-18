@@ -1,0 +1,16 @@
+  E1 Elastic net (nested CV)   Apr2m (birth+M1 -> M3, 61 d) kfold     99.7s  MAE_ADG=0.0775
+  E2 Huber robust (nested CV)  Apr2m (birth+M1 -> M3, 61 d) kfold    613.9s  MAE_ADG=0.0780
+  E3 Gaussian process (ARD)    Apr2m (birth+M1 -> M3, 61 d) kfold    400.1s  MAE_ADG=0.0809
+  E4 Random forest (nested CV) Apr2m (birth+M1 -> M3, 61 d) kfold   3884.2s  MAE_ADG=0.0786
+  E5 Gradient boosting (nested CV) Apr2m (birth+M1 -> M3, 61 d) kfold   4432.2s  MAE_ADG=0.0791
+  E6 Stacked ensemble (nested CV) Apr2m (birth+M1 -> M3, 61 d) kfold   1351.9s  MAE_ADG=0.0785
+  B0 Carry-forward             Apr2m (birth+M1 -> M3, 61 d) kfold      3.0s  MAE_ADG=0.3913
+  B1 Mean gain                 Apr2m (birth+M1 -> M3, 61 d) kfold      2.7s  MAE_ADG=0.0780
+  B2 Linear trend              Apr2m (birth+M1 -> M3, 61 d) kfold      3.0s  MAE_ADG=0.2559
+  B2s Shrunk trend             Apr2m (birth+M1 -> M3, 61 d) kfold      2.7s  MAE_ADG=0.0787
+  B3 Ridge                     Apr2m (birth+M1 -> M3, 61 d) kfold      7.2s  MAE_ADG=0.0771
+  B3 RF                        Apr2m (birth+M1 -> M3, 61 d) kfold    734.5s  MAE_ADG=0.0802
+  B3 GBM                       Apr2m (birth+M1 -> M3, 61 d) kfold    210.9s  MAE_ADG=0.0864
+  B3 SVR                       Apr2m (birth+M1 -> M3, 61 d) kfold    118.9s  MAE_ADG=0.0786
+  B6 CNN fusion                Apr2m (birth+M1 -> M3, 61 d) kfold     11.3s  MAE_ADG=0.0772
+  B7 Image-weight trend        Apr2m (birth+M1 -> M3, 61 d) kfold     12.7s  MAE_ADG=0.3933
